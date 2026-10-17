@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from src.Routes.Document_routes import router as upload_documents
 from fastapi.middleware.cors import CORSMiddleware
 
+import utils.transport
+import utils.session
 # Inicializar la aplicación principal de FastAPI
 app = FastAPI(
     title="API de Procesamiento y Validación de Documentos",
